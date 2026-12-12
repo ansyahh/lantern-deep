@@ -1,0 +1,14 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: radial-gradient(1100px 640px at 50% 38%, #17353d 0%, #08161d 58%, #04090d 100%);
+  font-family: Georgia, "Times New Roman", serif; color: #e8dcc0;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+canvas {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(232,220,192,.18);
+  background: #0a1c24; cursor: crosshair;
+}
+#fallback { text-align: center; font-size: 14px; opacity: .72; margin: 8px 0 0; }
